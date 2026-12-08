@@ -17,7 +17,7 @@ Finally, let's use the information provided by CodeQL to better understand the v
 1. Navigate to about **line 16** and modify it to the below.
 
    ```py
-   "SELECT * FROM books WHERE name LIKE %s", name
+   "SELECT * FROM books WHERE name LIKE :name", {'name': f"%{name}%"}
    ```
 
 1. Above the editor in the top-right, click the **Commit changes...** button. Use the defaults options to commit directly to the `main` branch.
